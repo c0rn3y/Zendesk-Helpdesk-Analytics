@@ -2,8 +2,6 @@
 
 An open-source analytics stack for Zendesk helpdesk data. Syncs your Zendesk data into PostgreSQL, visualizes it in Grafana, and uses AI to analyse agent performance — all self-hosted on your own infrastructure.
 
-![Dashboard Preview](screenshots/dashboard.png)
-
 ---
 
 ## What's included
